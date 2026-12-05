@@ -43,7 +43,15 @@
             <ColumnDefinition />
             <ColumnDefinition Width="38" />
         </Grid.ColumnDefinitions>
-        
+
+        <Border Grid.ColumnSpan="2" CornerRadius="12">
+            <Border.Background>
+                <ImageBrush ImageSource="/Windows/Assets/background.jpg"
+                            Stretch="UniformToFill"
+                            Opacity="0.8"/>
+            </Border.Background>
+        </Border>
+
         
         <!-- 右侧工具栏：提供关闭、托盘、置顶、悬浮层、日志、AHK、音量、声音和设置入口。 -->
         <StackPanel Grid.Column="1" Orientation="Horizontal">

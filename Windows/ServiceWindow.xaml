@@ -50,6 +50,14 @@
             </Style>
         </Grid.Resources>
 
+        <Border Margin="-10,-8" CornerRadius="12">
+            <Border.Background>
+                <ImageBrush ImageSource="/Windows/Assets/background.jpg"
+                            Stretch="UniformToFill"
+                            Opacity="0.8"/>
+            </Border.Background>
+        </Border>
+
         
         
         <!-- 窗口标题/控制区域：用于窗口拖动和关闭操作。 -->
