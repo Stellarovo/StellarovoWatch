@@ -71,7 +71,7 @@ namespace StellarWatch.Models
         // 设置项说明：主窗口网络速率显示开关：决定是否呈现各 Provider 的上传/下载速度面板。
         public bool Window_DisplaySpeed { get; set; } = true; 
         // 设置项说明：模块计时消退秒数：模块停止后，顶部/悬浮层计时标签保留的过渡时间。
-        public int Window_TimerDecaySeconds { get; set; } = 2; 
+        public int Window_TimerDecaySeconds { get; set; } = 0; 
 
         // 设置项说明：数据包落库开关：开启后 Provider 清理过期包时将其写入 SQLite 数据库，供日志窗口回看。
         public bool DB_SavePackets { get; set; } = true; 
@@ -104,7 +104,7 @@ namespace StellarWatch.Models
             {
                 Settings[name] = default(T);
                 if (name == "Inbound" || name == "SelfDisable" || name == "Buffer" || name == "AutoResync")
-                    Settings[name] = false;
+                    Settings[name] = true;
                 else if (name.Contains("Keybind"))
                     Settings[name] = new List<Keycode>();
                 else if (name == "TimeLimit")
