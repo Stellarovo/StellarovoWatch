@@ -30,6 +30,7 @@
     <None Remove="background.jpg" />
     <None Remove="background1.jpg" />
     <None Remove="Windows\Assets\appLogo.ico" />
+    <None Remove="Windows\Assets\background.jpg" />
     <None Remove="Windows\Assets\KantumruyPro-Regular.ttf" />
     <None Remove="Windows\Converters\PincushionDistortion.ps" />
   </ItemGroup>
@@ -37,6 +38,7 @@
   <!-- 应用资源：将应用图标、界面字体和已编译像素着色器打包进程序资源。 -->
   <ItemGroup>
     <Resource Include="Windows\Assets\appLogo.ico" />
+    <Resource Include="Windows\Assets\background.jpg" />
     <Resource Include="Windows\Assets\KantumruyPro-Regular.ttf">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
